@@ -9,3 +9,5 @@
 .modal fieldset>label{display:grid;grid-template-columns:minmax(0,1fr) 90px;align-items:center;gap:12px;margin:8px 0;overflow-wrap:anywhere}
 .modal fieldset>label input{margin:0;text-align:right}
 .modal fieldset>p:last-child:not(.muted){margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);text-align:right;font-weight:600}
+
+.member-avatar{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:var(--soft);color:var(--text);font-size:12px;font-weight:700;overflow:hidden;vertical-align:middle}.member-avatar img{width:100%;height:100%;object-fit:cover}.member-chip{display:flex;align-items:center;gap:9px;padding:4px 0}.member-chip strong,.member-chip small{display:block}.member-chip small{color:var(--muted);margin-top:3px}.profile-panel{max-width:560px}.profile-preview{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:22px 0}.large-avatar{width:96px;height:96px;flex-basis:96px;font-size:28px}.profile-panel .filebutton{cursor:pointer}.profile-panel form>label{margin:16px 0}.profile-panel .filebutton:focus-within{outline:2px solid var(--accent)}
