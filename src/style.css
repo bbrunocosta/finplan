@@ -60,3 +60,5 @@
 .projection-group-filter button.projection-category-option{display:flex;align-items:center;justify-content:space-between;gap:12px}.projection-category-check{margin-left:auto;min-width:14px;text-align:right;color:var(--accent);font-weight:700;flex-shrink:0}
 
 .projection-group-filter .projection-filter-heading:not(:first-child){border-top:1px solid var(--line);margin-top:10px;padding-top:12px;padding-bottom:8px}.projection-group-filter .projection-filter-done{margin-top:12px}
+
+.projection-analysis-toggles{display:flex;gap:14px;flex-wrap:wrap}.debt-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:16px}.debt-summary>div{border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:6px}.debt-summary small{color:var(--muted);font-size:12px}.debt-summary strong{font-size:16px}.debt-details{margin-top:12px;font-size:12px;color:var(--muted)}.debt-details summary{cursor:pointer}.debt-details>div{display:flex;justify-content:space-between;gap:12px;padding:8px;border-bottom:1px solid var(--line)}.debt-tag{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 5px}
