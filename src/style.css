@@ -80,3 +80,5 @@
 .dash-flow .chartcol{position:relative}.dash-warning-mark,.dash-warning-placeholder{display:block;height:18px;line-height:18px;font-size:13px}.dash-warning-mark,.dash-deficit-month>small{color:#c66b19}.dash-flow-alert{margin-top:16px;padding:12px 14px;border:1px solid #c66b1940;background:#c66b190b;border-radius:8px}.dash-flow-alert-heading{display:flex;align-items:center;gap:7px;color:#c66b19;font-size:13px}.dash-deficit-list{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px}.dash-deficit-list>span{display:flex;align-items:center;gap:8px;font-size:12px}.dash-deficit-list small{color:var(--muted)}.dash-deficit-list strong{color:#c66b19}
 
 header .members-invite{display:flex;align-items:center;gap:8px;margin:0 0 0 auto;flex-wrap:wrap}header .members-invite .invite-email{flex:1 1 220px;width:240px;margin:0}header .members-invite .invite-email input{margin:0}header .members-invite button{white-space:nowrap}@media(max-width:600px){header .members-invite{width:100%;margin:0}header .members-invite .invite-email{flex:1 1 130px;width:auto}}
+
+.members-panel>.people-row:first-child{border-top:0}
