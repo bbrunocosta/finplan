@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test src/domain.test.ts"
+    "test": "node --experimental-strip-types --test src/domain.test.ts",
+    "prebuild": "npm install --no-save --package-lock=false @resvg/resvg-js@2.6.2 && node scripts/render-share-card.mjs"
   },
   "dependencies": {
     "vue": "^3.5.0",
